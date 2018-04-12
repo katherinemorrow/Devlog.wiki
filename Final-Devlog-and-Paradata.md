@@ -1,8 +1,8 @@
-#Up and Running
+# Up and Running
 
 You Walk With Them: Geographies of Loss in Ottawa's Centretown is up and running! It profiles 32 veterans who served in the Great War and includes a series of 3 conversations which simulate chance encounters with members of the Elgin Street community spreading the news about people in their community. Overall, I'm pleased with how it turned out, and feel confident that ARIS was the way to go with this project. I like being able to lock my plaques until the user has read the introduction, and adding in the creative elements that MapMap would have lacked. The drawbacks to ARIS only affect me as a creator, because I found the game-editor's tendency to duplicate all my plaques (usually one has all the information I input, and the other has none of it) frustrating. The fact that ARIS only *really* runs on iPhone, and not Android is a drawback because I reach fewer people, but it also impacts me since I had to steal my sister's phone whenever I wanted to test the game out. These difficulties aside, I feel the advantages outway the disadvantages.
 
-#Glorious... Project Scaling?
+# Glorious... Project Scaling?
 
 Throughout this course, we've talked about glorious failure as something to be celebrated. YWWT is more a lesson in glorious reality checks. I failed to do what I originally wanted, but only because I couldn't dedicate myself to this project 24/7. Initially, I thought I was going to profile the communities from three churches, for both world wars. That was over-ambitious, to say the least. I scaled it down to one church, Knox, thinking that I could still do both wars. However, once I started the profiles, that also proved to be too much, as there were over 200 names for a single church. So, I focused solely on the First World War. Even then, due to time constraints, I only wound up looking at 32 of the 88 veterans of the Great War claimed by Knox. Despite working with exclusively digital sources, cross-referencing the service files, with the Commonwealth War Graves Commission, Circumstances of death registers, and virtual war memorial postings took a long time. If I had trouble locating the service file because the name on the plaque was vague, or there were multiple spells, or whatever the case was, the process took longer. If the soldier had a complicated history, the process took longer. If the writing in the service file was difficult to read, it took longer. So one of my major takeaways from this project is to set reasonable expectations for myself and my projects.
 
@@ -10,16 +10,16 @@ I went into this project thinking that everyone on the honour roll I was working
 
 In the beginning, I was going to incorporate sound into the game. Ultimately I was not able to do that based on time restrictions, and the work-load I had already chosen to take on. The inability to test sound on my Android device also contributed to that decision. 
 
-#A Note on Ethics
+# A Note on Ethics
 As I mentioned in class, because I am delving into the very personal medical records of these men, I have to make some choices about what to publish and what to leave out. Two soldiers had very personal health problems with their genitals: one had to be circumcised, and one partially castrated. That is highly personal information that I feel these men would not want to have out there in the world. At the same time, the goal of the project is to personalize the stories of loss in Centretown, and these stories are part of that. Ultimately, I choose to obfuscate, rather than divulge or conceal: penal problems become urological problems. This way, any sensibilities the soldiers themselves might have had about discussing their health problems are protected, but I'm not being disingenuous to my project's goals by blatantly leaving out critical parts of a soldier's story.
 
-#Tech Problems, Shortcomings, and Choices
+# Tech Problems, Shortcomings, and Choices
 
 In testing, I didn’t like the way the little red default icons looked, so for soldiers I didn’t have a visual for, I changed it to the Cross of Sacrifice if they were killed, or a Canadian cap badge if they survived the war. I chose the Cross of Sacrifice because it is a standard feature across all Commonwealth War Graves Commission cemeteries, so there is one near every soldier profiled. I chose cap badges for soldiers who survived the war because it would have been part of every soldier’s uniform.
 
 I decided that I wanted the player to read an introductory plaque before they could start playing, so I tried to lock the additional plaques until they read the intro. Unfortunately, this somehow meant that all the plaque texts started popping up after the introduction, and the player never sees the map showing where the men lived, which is a major point of the game. After all the plaques are forced on the player, they don’t even show up on the map. Very frustrating. I found out that the after you create the lock you have to save the file, navigate back to the maps portion of the file, and save again. Why this works, I do not know. But it does. So now the initial plaque shows up, and then the map goes blank while it loads all the plaques, and then they all appear and can be interacted with individually. The photos all appear as the same one for some reason in the Android version of the app, but on iPhone, they appear as I uploaded them, so I'm unsure why that happened. Perhaps just another failing of the Android version. I also couldn't test my conversations on Android, but because I wasn't building very difficult interactions it didn't prove to be a problem.
 
-#Final Thoughts
+# Final Thoughts
 I'm pleased with how the game turned out. I think it speaks to a void in Ottawa's heritage landscape and can be a good way to have people reexamine the history of their immediate surroundings. In the future, I'd like to finish profiling Knox and expand it to the other churches in the community. I know there are some comparable plaques in collegiate institutes and high schools in the area which could give a more complete picture of the human commitment this community made to the wars. 
 
 
